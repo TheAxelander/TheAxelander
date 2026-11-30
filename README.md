@@ -68,7 +68,7 @@ Right now my biggest project is OpenBudgeteer which is some kind of a selfhosted
 ## 🧪 &nbsp;Homelab Services
 
 <a href="https://github.com/ansible/ansible" target="_blank"><img src="./assets/ansible.png" alt="ansible" width="50" height="50"/></a>
-<a href="https://github.com/goauthentik/authentik" target="_blank"><img src="./assets/authentik.png" alt="authentik" width="50" height="50"/></a>
+<a href="https://github.com/pocket-id/pocket-id" target="_blank"><img src="./assets/pocketid.png" alt="pocketid" width="50" height="50"/></a>
 <a href="https://github.com/borgmatic-collective/borgmatic" target="_blank"><img src="./assets/borgmatic.png" alt="borgmatic" width="50" height="50"/></a>
 <a href="https://github.com/caddyserver/caddy" target="_blank"><img src="./assets/caddy.png" alt="caddy" width="50" height="50"/></a>
 <a href="https://checkmk.com" target="_blank"><img src="./assets/checkmk.png" alt="checkmk" width="50" height="50"/></a>
